@@ -6,8 +6,7 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 
 ---
 
-## Funcionalidades
-=======
+
 ##  Funcionalidades
 
 
@@ -19,8 +18,6 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 ---
 
 
-## Tecnologias utilizadas
-=======
 ##  Tecnologias utilizadas
 
 
@@ -32,9 +29,6 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 ---
 
 
-
-## Melhorias planejadas
-=======
 ##  Melhorias planejadas
 
 
@@ -52,8 +46,6 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 ---
 
 
-## Objetivo
-=======
 ##  Objetivo
 
 Além de validar e gerar CPFs, este projeto representa minha evolução como desenvolvedor. Pretendo continuar aprimorando o código conforme aprendo novos conceitos em Python e boas práticas de desenvolvimento.
