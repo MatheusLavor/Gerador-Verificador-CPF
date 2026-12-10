@@ -32,7 +32,7 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 ---
 
 
-<<<<<<< HEAD
+
 ## Melhorias planejadas
 =======
 ##  Melhorias planejadas
