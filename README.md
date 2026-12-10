@@ -6,16 +6,24 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 
 ---
 
+<<<<<<< HEAD
 ## Funcionalidades
+=======
+##  Funcionalidades
+>>>>>>> 4e4600a (Remoção de Caracteres)
 
-- ✅ Verificar se um CPF é válido
-- ✅ Gerar um CPF válido a partir dos 9 primeiros dígitos informados
-- ✅ Remoção automática de caracteres como "." e "-"
-- ✅ Menu interativo no terminal
+-  Verificar se um CPF é válido
+-  Gerar um CPF válido a partir dos 9 primeiros dígitos informados
+-  Remoção automática de caracteres como "." e "-"
+-  Menu interativo no terminal
 
 ---
 
+<<<<<<< HEAD
 ## Tecnologias utilizadas
+=======
+##  Tecnologias utilizadas
+>>>>>>> 4e4600a (Remoção de Caracteres)
 
 - Python 3
 - Módulo `re`
@@ -25,7 +33,11 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 ---
 
 
+<<<<<<< HEAD
 ## Melhorias planejadas
+=======
+##  Melhorias planejadas
+>>>>>>> 4e4600a (Remoção de Caracteres)
 
 - [ ] Refatorar o código utilizando funções [Em andamento...}
 - [ ] Eliminar código duplicado
@@ -40,7 +52,11 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 
 ---
 
+<<<<<<< HEAD
 ## Objetivo
+=======
+##  Objetivo
+>>>>>>> 4e4600a (Remoção de Caracteres)
 
 Além de validar e gerar CPFs, este projeto representa minha evolução como desenvolvedor. Pretendo continuar aprimorando o código conforme aprendo novos conceitos em Python e boas práticas de desenvolvimento.
 
