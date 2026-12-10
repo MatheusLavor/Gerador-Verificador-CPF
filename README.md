@@ -51,7 +51,7 @@ Este projeto faz parte do meu processo de aprendizado e continuará recebendo me
 
 ---
 
-<<<<<<< HEAD
+
 ## Objetivo
 =======
 ##  Objetivo
