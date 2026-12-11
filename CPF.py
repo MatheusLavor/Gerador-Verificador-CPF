@@ -127,6 +127,6 @@ while True:
         continue
     if opcoes == "3":
         print("Obrigado por utilizar o Gerador e Verificador de CPF!")
-        print("Até a próxima. 👋")
+        print("Até a próxima. ")
         break
 
